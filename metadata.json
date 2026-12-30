@@ -1,0 +1,6 @@
+{
+  "name": "AREM — AI Animation Director",
+  "description": "Visual-heavy screening room and portfolio showcase for AI animation director and filmmaker AREM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
