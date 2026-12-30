@@ -58,6 +58,12 @@ export function Footer({ onOpenBooking, onOpenAddFilm }: FooterProps) {
             <a href="#craft" className="hover:text-[#F4F2EE] transition-colors">
               Craft
             </a>
+            <a href="https://arem.is-a.dev/" className="hover:text-[#F4F2EE] transition-colors">
+              Developer Portfolio
+            </a>
+            <a href="mailto:arem.dehv@gmail.com" className="hover:text-[#F4F2EE] transition-colors">
+              arem.dehv@gmail.com
+            </a>
             <button
               type="button"
               onClick={onOpenAddFilm}
