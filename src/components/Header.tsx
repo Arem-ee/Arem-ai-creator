@@ -10,7 +10,6 @@ const NAV_LINKS = [
   { href: '#works', label: 'Works' },
   { href: '#breakdown', label: 'Frames' },
   { href: '#craft', label: 'Craft' },
-  { href: 'https://arem.is-a.dev/', label: 'Portfolio' },
 ];
 
 export function Header({ onOpenBooking }: HeaderProps) {
