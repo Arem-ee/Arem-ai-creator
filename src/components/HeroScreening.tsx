@@ -140,6 +140,12 @@ export function HeroScreening({
               >
                 AREM
               </h1>
+              <p className="mt-3 max-w-xl text-sm leading-relaxed text-[#E8E5DE]">
+                Director and visual storyteller working across film, motion, and generative media.
+              </p>
+              <p className="mt-2 text-xs text-[#B6B3C2]">
+                AI commercials for brands: standard $350, premium $750 with cutdowns, 50% deposit to start. Spec work is labelled as spec.
+              </p>
               <p className="mt-3 flex flex-wrap items-center gap-2 text-xs text-[#B6B3C2]">
                 <span>Selected Reel {featuredFilm.year}</span>
                 <span aria-hidden="true">·</span>
